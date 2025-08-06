@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 80">
+  <!-- Fundo retangular com bordas arredondadas -->
+  <rect x="10" y="10" width="280" height="60" rx="10" ry="10" fill="#FFE600" stroke="#0033A0" stroke-width="2"/>
+  
+  <!-- Texto "mercado" -->
+  <text x="150" y="40" font-family="Arial" font-size="24" font-weight="bold" fill="#0033A0" text-anchor="middle">mercado</text>
+  
+  <!-- Texto "envios" -->
+  <text x="150" y="60" font-family="Arial" font-size="24" font-weight="bold" fill="#2E7D32" text-anchor="middle">envios full</text>
+</svg>

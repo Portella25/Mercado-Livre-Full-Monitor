@@ -1,0 +1,30 @@
+{
+  "name": "mercado-livre-full-monitor",
+  "version": "0.1.0",
+  "description": "Aplicação para monitoramento de produtos Mercado Envios Full",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && python main.py",
+    "dev:frontend": "cd frontend && npm run dev",
+    "install:all": "npm run install:backend && npm run install:frontend",
+    "install:backend": "cd backend && pip install -r requirements.txt",
+    "install:frontend": "cd frontend && npm install",
+    "build": "cd frontend && npm run build",
+    "start": "concurrently \"npm run start:backend\" \"npm run start:frontend\"",
+    "start:backend": "cd backend && python main.py",
+    "start:frontend": "cd frontend && npm run start"
+  },
+  "keywords": [
+    "mercado-livre",
+    "fulfillment",
+    "monitor",
+    "nextjs",
+    "fastapi"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "admin@admin.com": {
+    "id": "d2180c228031f4fe",
+    "email": "admin@admin.com",
+    "password": "20ec9872b7c60b90a2d0434668eb592e$2fa0e35308d7f9e7aee751e136877f346faf2b597ba1bb5155a368243a277fa6",
+    "name": "Administrador",
+    "is_admin": true,
+    "created_at": "2025-08-04T19:05:20.188472",
+    "last_login": null
+  }
+}

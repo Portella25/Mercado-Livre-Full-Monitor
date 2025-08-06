@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300">
+  <!-- Fundo amarelo retangular (mantido do logo original) -->
+  <path d="M82.7 0h834.6c45.7 0 82.7 37 82.7 82.7v134.6c0 45.7-37 82.7-82.7 82.7H82.7C37 300 0 263 0 217.3V82.7C0 37 37 0 82.7 0z" fill="#FFE600"/>
+  
+  <!-- Caminhão de entrega expressa -->
+  <g transform="translate(70, 50) scale(1.0)">
+    <!-- Cabine do caminhão -->
+    <rect x="50" y="80" width="180" height="120" rx="20" ry="20" fill="#2D3277"/>
+    
+    <!-- Para-brisa -->
+    <rect x="160" y="100" width="50" height="60" rx="5" ry="5" fill="#A5D6FF"/>
+    
+    <!-- Farol -->
+    <circle cx="80" cy="160" r="15" fill="#FFFFFF"/>
+    
+    <!-- Carroceria do caminhão -->
+    <rect x="230" y="100" width="280" height="100" fill="#2D3277"/>
+    
+    <!-- Detalhe da carroceria - linha de velocidade -->
+    <path d="M230 120 L510 120" stroke="#FFE600" stroke-width="8" stroke-linecap="round"/>
+    <path d="M230 150 L510 150" stroke="#FFE600" stroke-width="8" stroke-linecap="round"/>
+    <path d="M230 180 L510 180" stroke="#FFE600" stroke-width="8" stroke-linecap="round"/>
+    
+    <!-- Rodas -->
+    <circle cx="120" cy="200" r="30" fill="#333333"/>
+    <circle cx="120" cy="200" r="15" fill="#666666"/>
+    <circle cx="320" cy="200" r="30" fill="#333333"/>
+    <circle cx="320" cy="200" r="15" fill="#666666"/>
+    <circle cx="460" cy="200" r="30" fill="#333333"/>
+    <circle cx="460" cy="200" r="15" fill="#666666"/>
+    
+    <!-- Texto "EXPRESS" -->
+    <text x="320" y="160" font-family="Arial" font-size="32" font-weight="bold" fill="#FFE600" text-anchor="middle">EXPRESS</text>
+  </g>
+</svg>

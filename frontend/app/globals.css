@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 255, 255, 255; /* white */
+  --background-end-rgb: 255, 255, 255; /* white */
+}
+
+.dark {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 255, 230, 0; /* ml-yellow */
+  --background-end-rgb: 255, 230, 0; /* ml-yellow */
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(
+      to bottom,
+      transparent,
+      rgb(var(--background-end-rgb))
+    )
+    rgb(var(--background-start-rgb));
+  min-height: 100vh;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-ml-dark-blue text-white font-semibold py-2 px-4 rounded-md hover:bg-ml-blue transition-colors duration-300;
+  }
+  
+  .btn-secondary {
+    @apply bg-ml-yellow text-ml-dark-blue font-semibold py-2 px-4 rounded-md hover:bg-yellow-400 transition-colors duration-300 dark:bg-ml-blue dark:text-ml-yellow dark:hover:bg-blue-800;
+  }
+  
+  .card {
+    @apply bg-ml-dark-blue rounded-lg shadow-card p-6 text-white;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-2 border border-ml-dark-blue rounded-md focus:outline-none focus:ring-2 focus:ring-ml-blue focus:border-transparent bg-white text-ml-dark-blue;
+  }
+  
+  .file-input {
+    @apply block w-full text-sm text-ml-dark-blue
+      file:mr-4 file:py-2 file:px-4
+      file:rounded-md file:border-0
+      file:text-sm file:font-semibold
+      file:bg-ml-dark-blue file:text-ml-yellow
+      hover:file:bg-ml-blue
+      cursor-pointer;
+  }
+}
